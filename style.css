@@ -18,3 +18,15 @@ li {
     color: #2e974e;
     font-size: 18px;
 }
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+.card2 {
+    background-color: #dee468;
+    padding: 20px;
+    border-radius: 60px;
+    margin-bottom: 10px;
+}
