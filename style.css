@@ -62,3 +62,7 @@ li {
 .button:hover {
     background-color: #7b2ff7;
 }
+
+.photo-box {
+    text-align: center;
+}
