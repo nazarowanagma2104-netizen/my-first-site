@@ -41,3 +41,23 @@ li {
 .card2 {
     flex: 1 1 250px;
 }
+
+.avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.button {
+    display: inline-block;
+    background-color: #23151e;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-bottom: 20px;
+}
+
+.button:hover {
+    background-color: #7b2ff7;
+}
