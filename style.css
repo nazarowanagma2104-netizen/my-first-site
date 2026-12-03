@@ -48,9 +48,10 @@ li {
     border-radius: 50%;
     object-fit: cover;
 }
+
 .button {
     display: inline-block;
-    background-color: #23151e;
+    background-color: #d6249f;
     color: white;
     padding: 12px 24px;
     border-radius: 8px;
