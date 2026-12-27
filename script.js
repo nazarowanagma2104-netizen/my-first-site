@@ -75,7 +75,7 @@ console.log(hobbies[0]);
 console.log(hobbies[2]);
 console.log(hobbies.length);
 
-hobbies.push("Программирование");
+hobbies.push("Программирование", "Выходить на природу", "Вкусно готовить");
 console.log(hobbies.length);
 
 for (const hobby of hobbies) {
