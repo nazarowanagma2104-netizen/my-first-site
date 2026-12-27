@@ -68,3 +68,24 @@ console.log(getYearWord(21));
 console.log(getYearWord(22));
 console.log(getYearWord(25));
 console.log(getYearWord(12));
+
+const hobbies = ["Танцы", "Чтение книг", "Вкусно поесть"];
+
+console.log(hobbies[0]);
+console.log(hobbies[2]);
+console.log(hobbies.length);
+
+hobbies.push("Программирование");
+console.log(hobbies.length);
+
+for (const hobby of hobbies) {
+    console.log(hobby);
+}
+
+const hobbyList = document.getElementById("hobby-list");
+
+for (const hobby of hobbies){
+    const item = document.createElement("li");
+    item.textContent = hobby;
+    hobbyList.appendChild(item);
+}
