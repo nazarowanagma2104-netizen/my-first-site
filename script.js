@@ -101,4 +101,4 @@ console.log(me.university);
 me. age = 20;
 me.city = "Минск";
 console.log(me);
-console.log("Я учусь " + me.university + ", мне " + me.age + " " + getYearWord(me.age));
+console.log("Я учусь в " + me.university + ", мне " + me.age + " " + getYearWord(me.age));
