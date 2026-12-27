@@ -84,8 +84,21 @@ for (const hobby of hobbies) {
 
 const hobbyList = document.getElementById("hobby-list");
 
-for (const hobby of hobbies){
+for (const hobby of hobbies) {
     const item = document.createElement("li");
     item.textContent = hobby;
     hobbyList.appendChild(item);
 }
+const me = {
+    name: "Нагма",
+    age: 19,
+    university: "БГУИР",
+    isLearning: true
+};
+console.log(me.name);
+console.log(me.university);
+
+me. age = 20;
+me.city = "Минск";
+console.log(me);
+console.log("Я учусь " + me.university + ", мне " + me.age + " " + getYearWord(me.age));
