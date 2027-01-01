@@ -98,7 +98,36 @@ const me = {
 console.log(me.name);
 console.log(me.university);
 
-me. age = 20;
+me.age = 20;
 me.city = "Минск";
 console.log(me);
 console.log("Я учусь в " + me.university + ", мне " + me.age + " " + getYearWord(me.age));
+
+const projects = [
+    { title: "Страница-визитка", tech: "HTML, CSS", done: true },
+    { title: "Кнопка и увлечения", tech: "JavaScript", done: true },
+    { title: "Приложение погоды", tech: "JavaScript, API", done: false }
+];
+
+console.log(projects[0].title);
+console.log(projects.length);
+
+for (const project of projects) {
+    console.log(project.title + " (" + project.tech + ")");
+}
+const projectsBox = document.getElementById("projects");
+
+for (const project of projects) {
+    const card = document.createElement("div");
+    card.className = "card";
+
+    const status = project.done ? "Готово" : "В процессе";
+
+    card.innerHTML = `
+    <h2>${project.title}</h2>
+    <p>Технология: ${project.tech}</p>
+    <p>Статус: ${status}</p>
+    `;
+    
+    projectsBox.appendChild(card);
+}
